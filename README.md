@@ -1,4 +1,4 @@
-# router on a stick
+# Router on a stick
 Router on a stick using Cisco Packet Tracer 
 
 
@@ -21,6 +21,8 @@ The result is a scalable, cost-effective network design commonly used in small o
 
 ## Router 1 configs
 <img width="689" height="598" alt="Screenshot 2026-01-15 at 9 43 39 AM" src="https://github.com/user-attachments/assets/7dae30a7-d593-4963-aa51-6a96dccbcdc5" />
+
+
 
 
 
