@@ -26,5 +26,5 @@ The result is a scalable, cost-effective network design commonly used in small o
 
 
 
-##Switch Configs:
+## Switch Configs:
 <img width="612" height="216" alt="Screenshot 2026-01-15 at 9 54 37 AM" src="https://github.com/user-attachments/assets/1f1c03ab-dae9-4fe5-a06d-9691f7697752" />
